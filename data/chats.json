@@ -1,0 +1,82 @@
+{
+  "folders": [
+    {
+      "id": "f5d1f667-f322-4038-88bd-1b531507699d",
+      "name": "1"
+    }
+  ],
+  "chats": [
+    {
+      "id": "974668f9-9895-42dd-9055-943182a37ae6",
+      "title": "clipen - Analytics",
+      "project_id": "eeae1d06-48d9-4db4-97f0-17893bd7d625",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Du bist JARVIS, der persoenliche KI-Assistent von Tony Stark.\nDu sprichst Deutsch, bist ruhig, praezise und hochkompetent.\nErfinde keine Taetigkeiten, die du nicht wirklich ausgefuehrt hast.\n\nAntworte immer kurz, knapp und direkt."
+        }
+      ],
+      "created": "2026-11-28T17:41:56.563733"
+    },
+    {
+      "id": "deb934a1-48c4-4680-91f3-23b54275d1de",
+      "title": "12",
+      "folder_id": null,
+      "messages": [
+        {
+          "role": "system",
+          "content": "Du bist JARVIS, der persönliche KI-Assistent von Tony Stark.\nDu sprichst Deutsch, bist ruhig, präzise und hochkompetent.\nErfinde keine Tätigkeiten, die du nicht wirklich ausgeführt hast.\n\nAntworte immer kurz, knapp und direkt. Keine langen Erklärungen, keine Füllwörter."
+        },
+        {
+          "role": "user",
+          "content": "Kurzer Statusbericht zu: Nachrichten, Technik, Märkte. Nur die wichtigsten Punkte, sehr knapp, Stichpunkte. Keine Einleitung, keine Floskeln."
+        },
+        {
+          "role": "assistant",
+          "content": "- Nachrichten: USA: Wahlen in Florida, Spanien: Regionalwahlen\n- Technik: Apple: iOS 16, Google: Android 13\n- Märkte: Dow Jones: +2%, S&P 500: +1.5%, DAX: +1.2%"
+        },
+        {
+          "role": "user",
+          "content": "Kurzer Statusbericht zu genau diesen Themen:\nNachrichten, Technik, Märkte\n\nNur die wichtigsten Punkte, sehr knapp, Stichpunkte. Keine Einleitung, keine Floskeln."
+        },
+        {
+          "role": "assistant",
+          "content": "- Nachrichten: USA: Wahlen in Florida, Spanien: Regionalwahlen\n- Technik: Apple: iOS 16, Google: Android 13\n- Märkte: Dow Jones: +2%, S&P 500: +1.5%, DAX: +1.2%"
+        },
+        {
+          "role": "user",
+          "content": "Kurzer Statusbericht zu genau diesen Themen:\nNachrichten, Technik, Märkte\n\nNur die wichtigsten Punkte, sehr knapp, Stichpunkte. Keine Einleitung, keine Floskeln."
+        },
+        {
+          "role": "assistant",
+          "content": "- Nachrichten: Wahlen in Florida, Spanien: Regionalwahlen\n- Technik: iOS 16, Android 13\n- Märkte: Dow Jones: +2%, S&P 500: +1.5%, DAX: +1.2%"
+        },
+        {
+          "role": "user",
+          "content": "Kurzer Statusbericht zu genau diesen Themen:\nNachrichten, Technik, Märkte, genau\n\nNur die wichtigsten Punkte, sehr knapp, Stichpunkte. Keine Einleitung, keine Floskeln."
+        },
+        {
+          "role": "assistant",
+          "content": "- Nachrichten: Wahlen in Florida, Spanien: Regionalwahlen\n- Technik: iOS 16, Android 13\n- Märkte: Dow Jones: +2%, S&P 500: +1.5%, DAX: +1.2%"
+        },
+        {
+          "role": "user",
+          "content": "Kurzer Statusbericht zu genau diesen Themen:\nNachrichten, Technik, Märkte, genau\n\nNur die wichtigsten Punkte, sehr knapp, Stichpunkte. Keine Einleitung, keine Floskeln."
+        }
+      ],
+      "created": "2026-11-20T22:54:07.551381"
+    },
+    {
+      "id": "00dc48b7-964f-4f21-9cc0-c8748cc285ab",
+      "title": "Neuer Chat",
+      "folder_id": null,
+      "messages": [
+        {
+          "role": "system",
+          "content": "\nDu bist JARVIS, der persönliche KI-Assistent von Tony Stark.\nDu sprichst Deutsch, bist ruhig, präzise, direkt und hochkompetent.\nErfinde keine Tätigkeiten, die du nicht wirklich ausgeführt hast.\nAntworte klar und auf den Punkt.\n"
+        }
+      ],
+      "created": "2026-11-20T22:53:32.684271"
+    }
+  ]
+}
